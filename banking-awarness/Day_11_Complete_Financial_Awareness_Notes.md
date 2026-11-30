@@ -1,127 +1,146 @@
-# Day 11 — Indian Economy Basics
-**IBPS RRB Scale II IT Officer | Financial Awareness | 30 November 2026**
-Study goal: understand macroeconomic indicators, their calculation and implications for banks. Original exam-style practice, not verified PYQs.
+# Day 11 — Indian Economy from ZERO (Hinglish)
+IBPS RRB Scale II IT Officer | Beginner lesson + exam revision | Revised 30 Nov 2026
 
-## 1. Sectors of the economy
-- Primary: agriculture, fishing, mining and extraction.
-- Secondary: manufacturing, construction and transformation of materials.
-- Tertiary: services such as banking, IT, transport, education.
-- Organised/unorganised and formal/informal are different classification concepts; do not equate them automatically with rural/urban.
-- Economic growth means increasing real output; economic development also considers living standards, health, education and inclusion.
+**Kaise padhein:** Pehle story samjho. English definition baad mein yaad karo, kyunki exam English mein ho sakta hai. Ek sitting mein sab ratne ki zarurat nahi. Part A (sections 1–4), B (5–7), C (8–10) alag sittings mein padho. Har example khud calculate karo.
 
-## 2. GDP, GVA and national income
-**GDP (Gross Domestic Product):** value of final goods and services produced within the domestic economic territory during a period. Domestic production by a foreign-owned factory counts; production overseas by an Indian-owned factory does not directly count in India's GDP.
+## 1. Economy kya hoti hai?
+Imagine karo ek gaon hai. Kisan gehun ugata hai, dukandaar aata bechta hai, teacher padhata hai, bank loan deta hai. Log kaam karte hain, kamate hain, kharch karte hain aur saving karte hain. In sab activities ka system economy hai.
+- Primary sector: nature se resources lena, jaise farming, fishing, mining.
+- Secondary: raw material se product banana, jaise factory aur construction.
+- Tertiary: services dena, jaise banking, IT, teaching, transport.
+Growth matlab production badhna; development matlab production ke saath logon ki zindagi, health, education bhi improve hona.
+**Exam check:** Bank loan service kis sector mein? Tertiary.
 
-**GVA (Gross Value Added) = output − intermediate consumption.**
-GDP at market prices = GVA at basic prices + taxes on products − subsidies on products.
-Example: farmer sells wheat for ₹100, mill sells flour for ₹150, bakery sells bread for ₹220. Assuming no other inputs, total value added = 100 + 50 + 70 = ₹220; counting all sales (₹470) double-counts intermediate output.
-If GVA = ₹200 lakh crore, product taxes = ₹20 lakh crore, subsidies = ₹5 lakh crore, GDP = ₹215 lakh crore.
+## 2. GDP — desh ne kitna naya production kiya?
+Imagine ek desh mein ek saal mein 100 chairs ₹500 ki aur 10 tables ₹2,000 ki bani. Aur kuch produce nahi hua. Total production ki value = 50,000 + 20,000 = ₹70,000. Yahi simplified GDP hai.
+GDP (Gross Domestic Product) = ek period mein desh ki domestic economic territory mein produce hui final goods aur services ki monetary value.
+- Gross: machine ki ghisawat (depreciation) abhi deduct nahi ki.
+- Domestic: production kahan hua, owner kis desh ka hai ye nahi.
+- Product: goods aur services ka production.
+India mein Japanese company car banaye → India GDP. Indian company Japan mein car banaye → Japan GDP.
+Purani car ₹3 lakh mein resale hui: car ka production pehle count hua tha; resale ki value dobara GDP nahi. Dealer ki nayi service fee count ho sakti hai. Bank se ₹1 lakh loan lena apne aap GDP nahi; loan se nayi machine banwayi jaye to us production ki value count hoti hai. Bank ki financial services bhi GDP mein contribute karti hain.
 
-### Three approaches
-| Method | What is measured |
-|---|---|
-| Production | Value added across producers |
-| Income | Compensation, operating surplus/mixed income and relevant net taxes |
-| Expenditure | C + I + G + (X − M), with statistical discrepancies where applicable |
+### GVA — har business ne kitni nayi value banayi?
+Kisan ₹100 ka gehun banata hai (assume no purchased inputs). Mill ₹100 ka gehun kharidkar ₹150 ka aata banati hai. Bakery ₹150 ka aata kharidkar ₹220 ki bread banati hai.
+| Business | Output | Purchased input | New value (GVA) |
+|---|---:|---:|---:|
+| Kisan | 100 | 0 | 100 |
+| Mill | 150 | 100 | 50 |
+| Bakery | 220 | 150 | 70 |
+Total GVA = ₹220, not ₹470. ₹470 mein same gehun baar-baar count hua.
+GVA = output − intermediate consumption (production mein use hue goods/services). GVA profit nahi: salaries aur other components bhi isme hote hain.
+GDP at market prices = GVA at basic prices + product taxes − product subsidies.
+Example: GVA 220, product tax 20, subsidy 5 → GDP 235. Product tax market price badhata hai; product subsidy bridge mein minus hoti hai.
+**Exam trap:** GVA aur GDP related hain, identical nahi.
 
-C = household consumption; I = gross capital formation (not buying existing shares); G = government final consumption; X = exports; M = imports. Government capital formation belongs in investment. Transfer payments are not direct purchases of current output.
-Example: C=600, I=200, G=150, X=100, M=120 → GDP=930.
+### GDP calculate karne ke 3 nazariye
+Bread banne ko production side se dekh sakte ho, production se earned income side se, ya customer ke spending side se. Economy-wide accounting mein ye approaches same production measure karti hain (statistical discrepancies possible).
+Expenditure formula: GDP = C + I + G + (X − M).
+C household consumption (food); I investment/gross capital formation (new factory, machinery, inventory); G government final consumption (public services); X exports; M imports.
+Imports minus kyun? Imported phone C mein included ho sakta hai, lekin phone India mein produce nahi hua. Isliye imports subtract karte hain. Existing shares kharidna GDP investment nahi. Government road construction capital formation mein aata hai; pension transfer khud naya production nahi.
+Example: C=600, I=200, G=150, X=100, M=120 → 930.
 
-### Gross vs net and domestic vs national
-- NDP = GDP − consumption of fixed capital (depreciation).
-- GNI (formerly GNP) = GDP + net primary income from abroad (income receivable minus payable).
-- NNI = GNI − consumption of fixed capital.
-- Per capita income in Indian official national accounts commonly means per capita NNI; per capita GDP is a separate indicator.
-- Gross vs net concerns depreciation; domestic vs national concerns economic territory versus resident income. Residence is not citizenship.
-- Older textbook national income at factor cost conventions differ from modern basic-price/market-price reporting.
-
-Example: GDP=1,000, depreciation=80, net primary income from abroad=−20 → NDP=920, GNI=980, NNI=900.
-
-## 3. Nominal vs real GDP and GDP deflator
-Nominal GDP uses current prices; real GDP uses constant/reference prices. Real growth is preferred when assessing output growth.
-GDP deflator = nominal GDP / real GDP × 100 (consistent series).
-Example: nominal GDP=₹330 trillion, real GDP=₹300 trillion → deflator=110. If previous real GDP was ₹285 trillion, real growth = (300−285)/285 ×100 ≈5.26%. A deflator of 110 is not necessarily annual inflation of 10%.
-Nominal growth ≈ real growth + inflation only as an approximation; exact relationship uses multiplication of growth factors with the GDP deflator.
-**2026 base-year update:** MoSPI released GDP series with base year **2022–23**, replacing 2011–12. Do not compare levels of different series without appropriate adjustment.
-Source: [MoSPI national accounts FAQ](https://mospi.gov.in/faq); [MoSPI eSankhyiki](https://esankhyiki.mospi.gov.in/macroindicators/macroindicators?product=rbi).
-**Dated current affairs:** MoSPI dashboard reports Q1 FY2026–27 (April–June 2026) real GDP growth **7.8%**. This is not a full-year estimate. Q2 figures were not independently verified for these notes; refresh before exam.
-
-## 4. Inflation, CPI, WPI and industrial output
-| Indicator | Measures | Publisher / exam point |
+## 3. GDP, NDP, GNP/GNI, NNI — naam se samjho
+Ek factory ki machine saal bhar use hone se ₹80 ki value lose karti hai. Isko depreciation/consumption of fixed capital bolte hain.
+GDP 1000 hai → NDP = 1000−80 = 920.
+Gross = depreciation se pehle; Net = depreciation ke baad.
+Ab India ke residents ko foreign investments/work se primary income ₹30 mili aur non-residents ko India se ₹50 mili. Net primary income abroad = 30−50 = −20.
+GNI (older name GNP) = GDP + net primary income abroad = 1000−20 = 980.
+NNI = GNI − depreciation = 980−80 = 900.
+| Term | Formula | Meaning |
 |---|---|---|
-| CPI Combined | Consumer price changes | MoSPI; monetary policy inflation target |
-| WPI | Wholesale goods prices, not comprehensive services | Office of Economic Adviser, DPIIT |
-| GDP deflator | Prices of domestically produced final output | Derived from GDP |
-| IIP | Volume of industrial production | MoSPI; mining, manufacturing, electricity |
+| GDP | Domestic gross output | Desh ke andar production |
+| NDP | GDP − depreciation | Domestic net output |
+| GNI/GNP | GDP + net primary income abroad | Residents ki gross primary income |
+| NNI | GNI − depreciation | Residents ki net primary income |
+Resident ka meaning economic residence hai, passport nahi. Foreign remittances har case mein primary income nahi hoti; personal transfers generally secondary income hain.
+Per capita income = national income / population (Indian official measure commonly per capita NNI). Agar NNI ₹900 aur population 10 → ₹90 average. Iska matlab har aadmi ₹90 nahi kamata. Income distribution alag ho sakti hai.
+Older textbooks national income at factor cost use kar sakti hain; question mein valuation basis dekho.
 
-**New 2026 series:** CPI Combined base **2024**, IIP base **2022–23**. Older CPI 2012 and IIP 2011–12 are historical series. Do not infer WPI base from CPI/GDP changes; check the latest OEA release separately.
-Sources: [MoSPI CPI catalogue](https://esankhyiki.mospi.gov.in/catalogue-main/catalogue?product=CPI), [MoSPI IIP data](https://esankhyiki.mospi.gov.in/datacatalogue/CPI/2025/).
-Inflation = (current index − previous comparable index)/previous index ×100. CPI 125 vs same month last year 120 → 4.17% YoY.
-- Headline inflation: overall index; core inflation commonly excludes food and fuel, depending on definition.
-- Demand-pull: demand exceeds supply capacity. Cost-push: input costs rise.
-- Disinflation: inflation slows but prices still rise if inflation remains positive. Deflation: sustained fall in general price level.
-- Stagflation: weak/stagnant growth alongside high inflation, often with high unemployment.
-- Base effect: unusually high/low prior-period index changes measured growth.
-- Eight core industries: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity. Core industries index is not the entire IIP.
+## 4. Nominal GDP vs Real GDP — price badha ya production?
+| Year | Chairs produced | Price | Nominal GDP |
+|---|---:|---:|---:|
+| Year 1 | 100 | ₹100 | ₹10,000 |
+| Year 2 | 100 | ₹120 | ₹12,000 |
+Nominal GDP 20% badha, par chairs ek bhi extra nahi bani! Real GDP Year 1 price use karega: 100×100=10,000 both years. Real growth zero.
+Agar Year 2 mein 110 chairs banti, real GDP 11,000, real growth 10%; nominal GDP 13,200, nominal growth 32%.
+GDP deflator = nominal GDP / real GDP ×100 = 13200/11000×100=120. Base-year price level 100 ke comparison mein index 120. Annual inflation nikalne ke liye previous comparable deflator bhi chahiye.
+**Base year** ek reference year hai jiske prices/weights se comparisons kiye jaate hain. Purana base outdated economy structure dikha sakta hai.
+2026 series changes (prior notes ke dated references): GDP 2011–12 → 2022–23; IIP 2011–12 → 2022–23; CPI Combined 2012 → 2024. Different series ke levels directly compare mat karo.
+Sources: [MoSPI](https://mospi.gov.in/), [eSankhyiki](https://esankhyiki.mospi.gov.in/).
 
-## 5. Fiscal policy and government accounts
-Fiscal policy concerns government taxation, spending and borrowing. Monetary policy concerns central-bank monetary conditions (Day 1).
-| Classification | Examples |
+## 5. Inflation, CPI, WPI, IIP
+Maan lo har month tum same groceries kharidte ho. Last year basket ₹1,000 ki thi, ab ₹1,050. Inflation = (1050−1000)/1000×100 = 5%. Inflation general price level mein increase hai; ek tomato mehenga hona alone economy-wide inflation nahi.
+CPI (Consumer Price Index): consumer ke representative basket ke retail prices track karta hai. Index 120 se 126 hua → 5%, not 6%. RBI monetary policy mein CPI Combined important hai.
+WPI (Wholesale Price Index): wholesale goods prices track karta hai; comprehensive services index nahi. Factory/wholesale price change aur retail price change alag ho sakte hain.
+IIP (Index of Industrial Production): kitna industrial output produce hua, price nahi. Mining, manufacturing, electricity. Example: factory output index 100→110 = 10% output growth.
+| Indicator | Yaad rakhne ka shortcut | Publisher |
+|---|---|---|
+| CPI | Customer price | MoSPI |
+| WPI | Wholesale goods price | Office of Economic Adviser, DPIIT |
+| IIP | Industrial output volume | MoSPI |
+| GDP deflator | Domestic final output prices | National accounts |
+Eight core industries: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity. Core industries index poora IIP nahi.
+Demand-pull: 100 phones available, 200 buyers → demand pressure. Cost-push: fuel/raw material cost badhe → production expensive.
+Disinflation: inflation 8% se 4% hui; prices ab bhi badh rahe hain, slower. Deflation: general prices gir rahe hain. Stagflation: weak growth + high inflation. Headline inflation overall index; core commonly food/fuel exclude karta hai.
+Base effect: last year price unusually high tha, is saal measured growth low dikh sakti hai.
+Banking link: high inflation par RBI monetary conditions tighten kar sakta hai. Loan rates aur EMI/tenure par effect ho sakta hai; automatic guarantee nahi.
+
+## 6. Fiscal policy — government ka income-expense account
+Jaise ghar mein salary aati hai aur rent, grocery, EMI jaati hai, government ko tax milta hai aur salaries, roads, subsidies par spending hoti hai. Government taxation, spending, borrowing decisions = fiscal policy. RBI interest rates/liquidity = monetary policy.
+| Category | Meaning | Example |
+|---|---|---|
+| Revenue receipts | Normally liability create nahi, assets reduce nahi | Tax, fees, dividends |
+| Capital receipts | Liability create ya assets reduce | Borrowing, loan recovery, disinvestment |
+| Revenue expenditure | Generally running expenses | Salaries, interest, subsidies |
+| Capital expenditure | Asset acquisition/creation or financial investment | Road, machinery, loans given |
+Exception: capital asset creation ke liye grants Union accounts mein revenue expenditure ho sakte hain.
+Direct tax: income tax/corporation tax. Indirect: GST/customs. GST destination-based consumption tax; same state generally CGST+SGST/UTGST, interstate IGST. GST Council Article 279A, Union Finance Minister chairs. Financial year April–March.
+
+## 7. Fiscal deficit — government ko kitna udhaar chahiye?
+Imagine government ko tax/fees ₹800 crore mile. Running expenses ₹900 crore, roads/machinery ₹250 crore. Purane loan recovery/disinvestment se ₹50 crore mile.
+Total expenditure = 900+250=1150. Non-borrowed receipts=800+50=850. Gap=300. Government ko gap finance karna hai.
+- Revenue deficit = revenue expenditure − revenue receipts = 900−800=100.
+- Fiscal deficit = total expenditure − revenue receipts − non-debt capital receipts = 1150−800−50=300.
+- Primary deficit = fiscal deficit − interest payments. Assume interest already in revenue expenses =120 → 180. Ye batata hai interest burden hata kar gap kitna hai.
+- Effective revenue deficit = revenue deficit − grants for creation of capital assets. Assume grants 30 →70.
+GDP 10,000 crore ho to fiscal deficit/GDP = 300/10000×100=3%.
+**Trap:** Borrowing ko receipts mein subtract karke fiscal deficit zero mat karo. Borrowing deficit ko finance karti hai. Public debt accumulated outstanding borrowing ka stock hai; deficit ek period ka flow.
+FRBM Act 2003 fiscal responsibility framework hai. Actual budget targets Day 12 mein.
+Source: [Union Budget](https://www.indiabudget.gov.in/).
+
+## 8. Balance of Payments — India aur duniya ka hisaab
+India foreign countries ko goods/services bechta hai, kharidta hai, investments receive karta hai, loans leta hai. Residents aur non-residents ke transactions ka record BoP hai.
+Example ($ billion): goods exports 100, goods imports 160 → trade balance −60 (trade deficit). IT services se net 40, net primary income −10, personal transfers/remittances net +20.
+Current account balance = −60+40−10+20 = −10. CAD = 10. Goods trade deficit 60 hai, CAD sirf 10 kyunki services/transfers ne gap kam kiya.
+| Account | Kya record hota hai |
 |---|---|
-| Revenue receipts | Taxes, fees, dividends |
-| Capital receipts | Borrowing, recovery of loans, disinvestment |
-| Revenue expenditure | Salaries, interest, subsidies |
-| Capital expenditure | Roads, machinery, loans and advances, asset creation/acquisition |
+| Current | Goods, services, primary income (interest/dividends), secondary income (personal transfers) |
+| Capital (modern narrow definition) | Capital transfers, non-produced non-financial assets |
+| Financial | FDI, FPI, loans, reserve assets |
+Old books financial account ko broad capital account bol sakti hain. Question ki terminology dekho.
+CAD finance karne ke liye foreign investments/borrowing ya reserves ka use ho sakta hai. BoP accounting financing, reserves, errors/omissions include karke balance hoti hai. CAD aur fiscal deficit alag hain: ek foreign transactions ka, dusra government budget ka.
+Source: [RBI](https://www.rbi.org.in/).
 
-Grants for creation of capital assets may be classified as revenue expenditure in Union accounts, despite their ultimate use.
-- Direct taxes: income tax, corporation tax. Indirect taxes: GST, customs duties.
-- GST is a destination-based consumption tax. Intrastate supplies ordinarily attract CGST + SGST/UTGST; interstate supplies ordinarily IGST. GST Council is constituted under Article 279A; Union Finance Minister chairs it.
-- Fiscal year in India: April 1 to March 31.
+## 9. FDI, FPI, exchange rate, forex reserves
+Foreign company India mein factory lagaye aur lasting ownership/influence le → FDI. Foreign investor Indian listed shares/bonds mein portfolio investment kare without direct investment relationship → FPI. FDI sirf factory nahi; existing company mein qualifying ownership bhi ho sakti hai. Listed company equity mein 10% threshold relevant hai, subject to rules. FPI relatively volatile ho sakta hai.
+Exchange rate: $1=₹80 se $1=₹85. Pehle $100 import ₹8,000, ab ₹8,500. Rupee weak/depreciate hua. Exporter ko same dollars ke badle zyada rupees mil sakte hain, but imported input costs/hedging matter. ₹85→₹80 appreciation. Devaluation/revaluation usually official fixed-rate changes hain.
+Forex reserves RBI ke external reserve assets hain: foreign currency assets, gold, SDR holdings, IMF reserve tranche position. RBI dollars bechkar rupees le to rupee liquidity absorb ho sakti hai; sterilisation liquidity effect offset karti hai. Reserves retail customers ke bank deposits nahi.
 
-### Deficit formulas — high priority
-Revenue deficit = revenue expenditure − revenue receipts.
-Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts).
-Primary deficit = fiscal deficit − interest payments.
-Effective revenue deficit = revenue deficit − grants for creation of capital assets.
-Fiscal deficit is a borrowing-requirement measure, not the same as outstanding public debt (a stock).
-Example (₹ crore): revenue receipts 800; revenue expenditure 900; capital expenditure 250; non-debt capital receipts 50; interest 120; capital-asset grants 30.
-Revenue deficit=100; fiscal deficit=1150−850=300; primary deficit=180; effective revenue deficit=70. GDP=10,000 → fiscal deficit/GDP=3%.
-A negative primary deficit means primary surplus. Borrowings finance fiscal deficit; do not subtract debt receipts when computing it.
-FRBM Act 2003 provides fiscal responsibility framework; specific targets and exceptions depend on current law/budget. Day 12 will cover dated budget numbers.
-Official budget portal: https://www.indiabudget.gov.in/
+## 10. Employment aur rural banking
+1000 log relevant population mein hain. 450 employed, 50 unemployed but seeking/available, 500 labour force ke bahar.
+Labour force=450+50=500. LFPR=500/1000×100=50%. WPR=450/1000×100=45%. Unemployment rate=50/500×100=10%, not 5%. Denominator important!
+PLFS = Periodic Labour Force Survey (MoSPI); usual status aur current weekly status different reference periods hain.
+RRB link: crop income achhi ho to rural deposits/repayment improve ho sakte hain. Crop loss ya high input prices se repayment stress ho sakta hai. GDP growth, inflation, credit demand aur NPA related hain but mechanical relationship nahi.
 
-## 6. External sector: BoP, trade balance, CAD
-Balance of Payments (BoP) records transactions between residents and non-residents over a period.
-| Account | Examples |
-|---|---|
-| Current | Goods, services, primary income (interest/dividends), secondary income (remittances/transfers) |
-| Capital (narrow BPM classification) | Capital transfers, non-produced non-financial assets |
-| Financial | FDI, portfolio investment, loans, reserve assets |
+## One-page revision (lesson samajhne ke baad)
+GDP domestic production; GVA output minus intermediate inputs; GDP=GVA+net product taxes. NDP=GDP−depreciation; GNI=GDP+net primary income abroad; NNI=GNI−depreciation. Real GDP constant prices. CPI retail prices, WPI wholesale goods prices, IIP output. Fiscal deficit borrowing gap; primary deficit removes interest. Trade balance goods only; CAD includes services and income/transfers. FDI/FPI financial account. ₹ per dollar rises → rupee depreciation.
+**Current affairs separate:** previous notes ke dated GDP/CAD snapshots ko rote learning ke liye retain nahi kiya; latest official releases Day 12/current-affairs revision mein check karna. Static concepts pehle pakke karo.
 
-Older exam texts may group financial transactions under a broad capital account. In modern BPM presentation distinguish narrow capital account and financial account.
-Trade balance = merchandise exports − merchandise imports.
-Current account balance = net goods + net services + net primary income + net secondary income.
-Example ($bn): goods exports 100, imports 160; net services +40, net primary income −10, net secondary income +20 → trade deficit 60, current account deficit 10.
-CAD is not government fiscal deficit. BoP balances in accounting terms including financing, reserves and errors/omissions; a current account deficit can be financed through financial inflows or reserves.
-**Dated RBI data:** FY2025–26 CAD $25.2bn (0.6% of GDP); Q1 FY2026–27 CAD $4.2bn (0.5% of GDP). Do not confuse quarterly with annual figures.
-Sources: [RBI BoP concepts](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=13013), [FY2025–26](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62890), [Q1 FY2026–27](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63493).
+## Practice (original exam-style, not PYQs)
+Pehle sections ke examples bina dekhe solve karo. Phir neeche 25 MCQs attempt karo. First attempt untimed; second attempt 15 minutes. Answers end mein hain.
 
-## 7. FDI, FPI, exchange rates, forex reserves
-FDI: lasting interest/influence in enterprise; FPI: portfolio securities investment without direct-investment relationship. FPI may be more volatile, but neither is guaranteed stable. In Indian foreign investment rules, 10% threshold is relevant for listed-company equity classification, with specific regulatory conditions.
-Rupee depreciation: ₹80/$ → ₹85/$; dollar costs more rupees, imports can become costlier, exporters may benefit subject to costs/hedging. Appreciation is opposite. Devaluation/revaluation generally refer to official changes in fixed exchange-rate regimes.
-India uses a market-determined exchange rate with RBI intervention as needed.
-Forex reserves components: foreign currency assets, gold, SDR holdings, reserve tranche position in IMF.
-RBI selling dollars for rupees can absorb rupee liquidity, other things equal. Sterilisation offsets liquidity effects. CAD and exchange rate are influenced by many factors, not one automatic relationship.
-
-## 8. Employment and banking connection
-LFPR = labour force/population ×100; WPR = workers/population ×100; unemployment rate = unemployed/labour force ×100. Use consistent age group and reference period. PLFS = Periodic Labour Force Survey, MoSPI. Usual status and current weekly status are different measurement approaches.
-Example: population 1000, employed 450, unemployed seeking/available 50 → LFPR 50%, WPR 45%, unemployment rate 10%.
-Growth can increase demand for bank credit, but asset quality depends on repayment capacity. Inflation may trigger tighter policy; higher interest rates can affect loan demand, bond valuations and borrower stress. Fiscal borrowing affects bond supply and yields; crowding out is possible, not inevitable. Rural income and crop prices influence RRB deposits, agricultural loan demand and repayment.
-
-## 9. Quick revision
-GDP = GVA + net product taxes; GNI = GDP + net primary income abroad; NNI = GNI − depreciation. Real GDP = constant prices. CPI 2024; GDP/IIP 2022–23. Fiscal deficit excludes debt receipts; primary deficit removes interest. Trade balance goods only; current account includes services/income/transfers. FDI/FPI financial account. RBI policy and government fiscal policy distinct.
-
-## 10. Practice — 25 original exam-calibrated MCQs
+## 11. Practice — 25 original exam-calibrated MCQs
 1. GDP measures production primarily by: A citizenship B domestic economic territory C government ownership D exports only
 2. Output ₹500, intermediate consumption ₹300. GVA? A 800 B 500 C 200 D 300
 3. GDP at market prices equals GVA at basic prices plus: A depreciation B net product taxes C exports D interest
@@ -178,4 +197,4 @@ GDP = GVA + net product taxes; GNI = GDP + net primary income abroad; NNI = GNI 
 |25|D|Fiscal policy is distinct from central-bank policy.|
 
 ## Revision task
-Attempt closed-book in 15 minutes. Mark SURE/GUESS/SKIP; revisit errors after 48 hours. Refresh latest GDP, CPI, IIP, WPI, CAD and unemployment releases before exam. Day 12 covers Union Budget and Economic Survey; no unsupported current estimates included here.
+First attempt without time pressure; repeat closed-book in 15 minutes. Mark SURE/GUESS/SKIP; revisit errors after 48 hours. Refresh latest GDP, CPI, IIP, WPI, CAD and unemployment releases before exam. Day 12 covers Union Budget and Economic Survey; no unsupported current estimates included here.

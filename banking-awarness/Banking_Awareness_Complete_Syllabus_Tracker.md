@@ -1,7 +1,7 @@
 # IBPS RRB Scale II IT Officer — Banking / Financial Awareness Syllabus Tracker
 
 **Exam target:** IBPS RRB Scale II IT Officer — 20 December 2026  
-**Last updated:** 28 November 2026  
+**Last updated:** 30 November 2026  
 **Repository folder:** [banking-awarness](https://github.com/champ13ns/notes/tree/main/banking-awarness)
 
 > **Important:** IBPS does not publish a single exhaustive, fixed topic-wise Banking/Financial Awareness syllabus that guarantees every question. This is our exam-oriented coverage tracker built around recurring bank-exam topics, financial awareness, banking current affairs, and IT/banking-tech developments. Current figures, circulars, appointments and schemes must be refreshed close to the exam.
@@ -11,8 +11,8 @@
 ## Progress at a glance
 
 - **Core foundation Days 1–14:** 7/14 complete (**50%**)
-- **Complete planned course (Days 1–18, including current affairs and revision):** 7/18 complete (**~39%**)
-- **Remaining:** 7 core topic days + 3 current-affairs/factbook days + 1 revision/mock day
+- **Complete planned course (Days 1–18, including current affairs and revision):** 7/18 studied (~39%), **10/18 days have notes uploaded**. Days 8–10 uploaded but require active study/quiz.
+- **Remaining to write:** 4 core topic days (Days 11–14), 3 current-affairs/factbook days (15–17), 1 revision/mock day (18); Days 8–10 notes uploaded but study/revision pending.
 - **Already covered:** RBI & monetary policy, Indian banking structure, banking operations, NPA & recovery, Basel/capital & risk, digital payments, financial markets.
 
 ### Status key
@@ -118,7 +118,7 @@
 
 **Notes:** [Day 8 — Indian Financial Institutions & Regulators](https://github.com/champ13ns/notes/blob/main/banking-awarness/Day_8_Complete_Financial_Awareness_Notes.md)
 
-## Day 9 — Financial Inclusion, Priority Sector & Government Schemes [PENDING]
+## Day 9 — Financial Inclusion, Priority Sector & Government Schemes [NOTES UPLOADED — STUDY PENDING]
 - Financial inclusion meaning, pillars and delivery channels
 - PM Jan Dhan Yojana (PMJDY), basic savings accounts and RuPay/DBT linkage
 - Direct Benefit Transfer (DBT), Aadhaar-enabled delivery
@@ -130,7 +130,7 @@
 - PSL: categories, targets, eligible sectors and common traps
 - Financial inclusion initiatives and relevant recent updates
 
-## Day 10 — Insurance & Pension [PENDING]
+## Day 10 — Insurance & Pension [NOTES UPLOADED — STUDY PENDING]
 - Life, general, health, crop and microinsurance
 - Insurance principles and terms: premium, sum insured, claim, nominee, surrender, riders, underwriting, reinsurance
 - LIC, GIC and insurance-sector structure
@@ -139,6 +139,10 @@
 - Pension basics; NPS, APY and PFRDA
 - Pension vs insurance; annuity basics
 - Important recent insurance/pension reforms and schemes
+
+**Notes:** [Day 9 — Financial Inclusion, PSL and Government Schemes](https://github.com/champ13ns/notes/blob/main/banking-awarness/Day_9_Complete_Financial_Awareness_Notes.md) | [Day 10 — Insurance and Pension](https://github.com/champ13ns/notes/blob/main/banking-awarness/Day_10_Complete_Financial_Awareness_Notes.md)
+
+**Audit:** [Banking notes quality review (30 Nov 2026)](https://github.com/champ13ns/notes/blob/main/banking-awarness/NOTES_AUDIT_2026-11-30.md)
 
 ## Day 11 — Indian Economy Basics [PENDING]
 - GDP, GVA, nominal vs real GDP, growth and base year

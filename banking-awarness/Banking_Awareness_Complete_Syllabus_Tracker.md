@@ -11,8 +11,8 @@
 ## Progress at a glance
 
 - **Core foundation Days 1–14:** 7/14 complete (**50%**)
-- **Complete planned course (Days 1–18, including current affairs and revision):** 7/18 studied (~39%), **10/18 days have notes uploaded**. Days 8–10 uploaded but require active study/quiz.
-- **Remaining to write:** 4 core topic days (Days 11–14), 3 current-affairs/factbook days (15–17), 1 revision/mock day (18); Days 8–10 notes uploaded but study/revision pending.
+- **Complete planned course (Days 1–18, including current affairs and revision):** 8/18 studied (~44%), **11/18 days have notes uploaded**. Day 9 study completion confirmed; Days 8, 10 and 11 study status pending.
+- **Remaining to write:** 3 core topic days (Days 12–14), 3 current-affairs/factbook days (15–17), 1 revision/mock day (18); Days 8, 10 and 11 notes uploaded but study/revision pending.
 - **Already covered:** RBI & monetary policy, Indian banking structure, banking operations, NPA & recovery, Basel/capital & risk, digital payments, financial markets.
 
 ### Status key
@@ -118,7 +118,7 @@
 
 **Notes:** [Day 8 — Indian Financial Institutions & Regulators](https://github.com/champ13ns/notes/blob/main/banking-awarness/Day_8_Complete_Financial_Awareness_Notes.md)
 
-## Day 9 — Financial Inclusion, Priority Sector & Government Schemes [NOTES UPLOADED — STUDY PENDING]
+## Day 9 — Financial Inclusion, Priority Sector & Government Schemes [COMPLETED]
 - Financial inclusion meaning, pillars and delivery channels
 - PM Jan Dhan Yojana (PMJDY), basic savings accounts and RuPay/DBT linkage
 - Direct Benefit Transfer (DBT), Aadhaar-enabled delivery
@@ -144,7 +144,9 @@
 
 **Audit:** [Banking notes quality review (30 Nov 2026)](https://github.com/champ13ns/notes/blob/main/banking-awarness/NOTES_AUDIT_2026-11-30.md)
 
-## Day 11 — Indian Economy Basics [PENDING]
+## Day 11 — Indian Economy Basics [NOTES UPLOADED — STUDY PENDING]
+
+**Notes:** [Day 11 — Indian Economy](https://github.com/champ13ns/notes/blob/main/banking-awarness/Day_11_Complete_Financial_Awareness_Notes.md)
 - GDP, GVA, nominal vs real GDP, growth and base year
 - Inflation, deflation, disinflation, stagflation
 - CPI, WPI and inflation measurement
@@ -267,9 +269,9 @@ Use a month-wise structure and retain only exam-relevant facts; avoid random new
 | 6 | Digital Banking & Payments | Completed |
 | 7 | Financial Markets | Completed |
 | 8 | Financial Institutions & Regulators | Notes uploaded — study pending |
-| 9 | Financial Inclusion & Govt Schemes | Pending |
+| 9 | Financial Inclusion & Govt Schemes | Completed |
 | 10 | Insurance & Pension | Pending |
-| 11 | Indian Economy Basics | Pending |
+| 11 | Indian Economy Basics | Notes uploaded; study pending |
 | 12 | Union Budget & Economic Survey | Pending |
 | 13 | Banking Laws & Compliance | Pending |
 | 14 | International Institutions, Reports & Indices | Pending |

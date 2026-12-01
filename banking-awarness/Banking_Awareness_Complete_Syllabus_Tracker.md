@@ -1,7 +1,7 @@
 # IBPS RRB Scale II IT Officer — Banking / Financial Awareness Syllabus Tracker
 
 **Exam target:** IBPS RRB Scale II IT Officer — 20 December 2026  
-**Last updated:** 30 November 2026  
+**Last updated:** 1 December 2026  
 **Repository folder:** [banking-awarness](https://github.com/champ13ns/notes/tree/main/banking-awarness)
 
 > **Important:** IBPS does not publish a single exhaustive, fixed topic-wise Banking/Financial Awareness syllabus that guarantees every question. This is our exam-oriented coverage tracker built around recurring bank-exam topics, financial awareness, banking current affairs, and IT/banking-tech developments. Current figures, circulars, appointments and schemes must be refreshed close to the exam.
@@ -11,8 +11,8 @@
 ## Progress at a glance
 
 - **Core foundation Days 1–14:** 7/14 complete (**50%**)
-- **Complete planned course (Days 1–18, including current affairs and revision):** 8/18 studied (~44%), **11/18 days have notes uploaded**. Day 9 study completion confirmed; Days 8, 10 and 11 study status pending.
-- **Remaining to write:** 3 core topic days (Days 12–14), 3 current-affairs/factbook days (15–17), 1 revision/mock day (18); Days 8, 10 and 11 notes uploaded but study/revision pending.
+- **Complete planned course (Days 1–18, including current affairs and revision):** 8/18 studied (~44%), **12/18 days have notes uploaded**. Day 9 study completion confirmed; Days 8, 10, 11 and 12 study status pending.
+- **Remaining to write:** 2 core topic days (Days 13–14), 3 current-affairs/factbook days (15–17), 1 revision/mock day (18); Days 8, 10, 11 and 12 notes uploaded but study/revision pending.
 - **Already covered:** RBI & monetary policy, Indian banking structure, banking operations, NPA & recovery, Basel/capital & risk, digital payments, financial markets.
 
 ### Status key
@@ -159,7 +159,9 @@
 - Forex reserves, exchange rate and depreciation/appreciation
 - Economic growth, development and major terms
 
-## Day 12 — Union Budget, Economic Survey & Government Finance [PENDING]
+## Day 12 — Union Budget, Economic Survey & Government Finance [NOTES UPLOADED — STUDY PENDING]
+
+**Notes:** [Day 12 — Union Budget & Economic Survey](https://github.com/champ13ns/notes/blob/main/banking-awarness/Day_12_Complete_Financial_Awareness_Notes.md)
 - Union Budget: purpose, constitutional basics and budget cycle
 - Receipts: revenue vs capital; expenditure: revenue vs capital
 - Deficits and financing
@@ -272,7 +274,7 @@ Use a month-wise structure and retain only exam-relevant facts; avoid random new
 | 9 | Financial Inclusion & Govt Schemes | Completed |
 | 10 | Insurance & Pension | Pending |
 | 11 | Indian Economy Basics | Notes uploaded; study pending |
-| 12 | Union Budget & Economic Survey | Pending |
+| 12 | Union Budget & Economic Survey | Notes uploaded — study pending |
 | 13 | Banking Laws & Compliance | Pending |
 | 14 | International Institutions, Reports & Indices | Pending |
 | 15 | Banking/Financial Current Affairs | Pending / rolling |

@@ -2,7 +2,7 @@
 
 **Exam:** IBPS RRB Officer Scale II — IT Officer  
 **Updated:** 2 December 2026  
-**Suggested study time:** 40–50 minutes + a 10-minute practice test
+**Suggested study time:** 40–50 minutes + an 11-minute 15-second practice test
 
 > **Study objective:** Understand what each law does, remember important years, sections and regulatory limits, and distinguish similar terms. Detailed litigation procedures and lengthy case studies are outside today's exam-preparation scope.
 
@@ -168,7 +168,7 @@ Example: A borrower takes a secured business loan against a shop. If the loan de
 
 | Feature | DRT | IBC |
 | --- | --- | --- |
-| Full form | Debt Recovery Tribunal | Insolvency and Bankruptcy Code |
+| Full form | Debts Recovery Tribunal | Insolvency and Bankruptcy Code |
 | Main purpose | Debt recovery and specified related disputes | Insolvency resolution or liquidation |
 | Appeal forum (typical) | DRAT | NCLAT for corporate insolvency |
 | Corporate insolvency adjudication | Not its usual role | NCLT |
@@ -503,7 +503,6 @@ Source: [RBI Report on Trend and Progress of Banking in India 2024–25, digital
 | Urjit Patel Committee | 2014 | Monetary policy framework and inflation targeting |
 | Nandan Nilekani Committee | 2019 | Deepening digital payments |
 | K. V. Kamath Committee | 2020 | Financial parameters for COVID-related loan resolution |
-| Tapan Ray Working Group | 2020 (report) | Review of core investment companies |
 
 Note that years refer to the relevant report or major reform period, not necessarily the constitution date.
 

@@ -10,9 +10,9 @@
 
 ## Progress at a glance
 
-- **Core foundation Days 1–14:** 7/14 complete (**50%**)
-- **Complete planned course (Days 1–18, including current affairs and revision):** 8/18 studied (~44%), **13/18 days have notes uploaded**. Day 9 study completion confirmed; Days 8, 10, 11, 12 and 13 study status pending.
-- **Remaining to write:** 1 core topic day (Day 14), 3 current-affairs/factbook days (15–17), 1 revision/mock day (18); Days 8, 10, 11, 12 and 13 notes uploaded but study/revision pending.
+- **Core foundation Days 1–14:** 8/14 study complete (57%); **14/14 notes uploaded (100%)**.
+- **Complete planned course (Days 1–18, including current affairs and revision):** 8/18 studied (~44%), **14/18 days have notes uploaded**. Day 9 study completion confirmed; Days 8, 10, 11, 12, 13 and 14 study status pending.
+- **Remaining to write:** 3 current-affairs/factbook days (15–17) and 1 revision/mock day (18); all core notes uploaded. Days 8, 10, 11, 12, 13 and 14 study/revision confirmation pending.
 - **Already covered:** RBI & monetary policy, Indian banking structure, banking operations, NPA & recovery, Basel/capital & risk, digital payments, financial markets.
 
 ### Status key
@@ -188,7 +188,9 @@
 - Important committees and reforms: Narasimham, Rangarajan and other exam-relevant committees
 - Regulatory circulars and key compliance updates
 
-## Day 14 — International Financial Institutions, Reports & Indices [PENDING]
+## Day 14 — International Financial Institutions, Reports & Indices [NOTES UPLOADED — STUDY PENDING]
+
+**Notes:** [Day 14 — International Financial Institutions, Reports & Indices](https://github.com/champ13ns/notes/blob/main/banking-awarness/Day_14_Complete_Financial_Awareness_Notes.md)
 - IMF, World Bank Group (IBRD/IDA/IFC/MIGA/ICSID)
 - ADB, AIIB, NDB and other relevant multilateral development banks
 - BIS and BCBS
@@ -278,7 +280,7 @@ Use a month-wise structure and retain only exam-relevant facts; avoid random new
 | 11 | Indian Economy Basics | Notes uploaded; study pending |
 | 12 | Union Budget & Economic Survey | Notes uploaded — study pending |
 | 13 | Banking Laws & Compliance | Notes uploaded — study pending |
-| 14 | International Institutions, Reports & Indices | Pending |
+| 14 | International Institutions, Reports & Indices | Notes uploaded — study pending |
 | 15 | Banking/Financial Current Affairs | Pending / rolling |
 | 16 | Banking Technology & Fintech Current Affairs | Pending / rolling |
 | 17 | Static Banking Factbook & Revision | Pending |

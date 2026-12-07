@@ -1,7 +1,7 @@
 # IBPS RRB Scale II IT Officer — Banking / Financial Awareness Syllabus Tracker
 
 **Exam target:** IBPS RRB Scale II IT Officer — 20 December 2026  
-**Last updated:** 7 December 2026  
+**Last updated:** 8 December 2026  
 **Repository folder:** [banking-awarness](https://github.com/champ13ns/notes/tree/main/banking-awarness)
 
 > **Important:** IBPS does not publish a single exhaustive, fixed topic-wise Banking/Financial Awareness syllabus that guarantees every question. This is our exam-oriented coverage tracker built around recurring bank-exam topics, financial awareness, banking current affairs, and IT/banking-tech developments. Current figures, circulars, appointments and schemes must be refreshed close to the exam.
@@ -11,8 +11,8 @@
 ## Progress at a glance
 
 - **Core foundation Days 1–14:** 8/14 study complete (57%); **14/14 notes uploaded (100%)**.
-- **Complete planned course (Days 1–18, including current affairs and revision):** 8/18 studied (~44%), **15/18 days have notes uploaded**. Day 9 study completion confirmed; Days 8, 10, 11, 12, 13, 14 and 15 study status pending.
-- **Remaining to write:** 2 current-affairs/factbook days (16–17) and 1 revision/mock day (18); all core notes uploaded. Day 15 covers June–6 December 2026 and needs a final current-affairs refresh before the exam. Days 8, 10, 11, 12, 13, 14 and 15 study/revision confirmation pending.
+- **Complete planned course (Days 1–18, including current affairs and revision):** 8/18 studied (~44%), **16/18 days have notes uploaded**. Day 9 study completion confirmed; Days 8, 10, 11, 12, 13, 14, 15 and 16 study status pending.
+- **Remaining to write:** 1 current-affairs/factbook day (17) and 1 revision/mock day (18); all core notes uploaded. Day 15 covers June–6 December 2026 and needs a final current-affairs refresh before the exam. Day 16 covers banking technology, fintech, digital payments and cybersecurity through 8 December 2026. Days 8, 10, 11, 12, 13, 14, 15 and 16 study/revision confirmation pending.
 - **Already covered:** RBI & monetary policy, Indian banking structure, banking operations, NPA & recovery, Basel/capital & risk, digital payments, financial markets.
 
 ### Status key
@@ -225,16 +225,11 @@ Track:
 
 Use a month-wise structure and retain only exam-relevant facts; avoid random news.
 
-## Day 16 — Banking Technology, Fintech & Digital Finance Current Affairs [PENDING]
-- UPI/NPCI products and new features
-- Digital banking, mobile banking and payments innovation
-- CBDC/e₹ pilots, use cases and updates
-- AI/ML in banking, RegTech, SupTech and responsible AI
-- Cybersecurity, fraud prevention, digital lending and data protection
-- RBI digital-lending, payment-security and IT-governance updates
-- Fintech companies and bank partnerships (only important exam-relevant news)
-- Cards, tokenisation, FASTag, cross-border payments and new payment rails
-- Important technology initiatives from RBI, NPCI, banks and government
+## Day 16 — Banking Technology, Fintech & Digital Finance [NOTES UPLOADED — STUDY PENDING]
+
+**Notes:** [Day 16 — Banking Technology, Digital Payments, Fintech & Cybersecurity](https://github.com/champ13ns/notes/blob/main/banking-awarness/Day_16_Complete_Financial_Awareness_Notes.md)
+
+**Snapshot:** 8 December 2026. Covers payment systems, UPI/NPCI features, CBDC, Account Aggregator, digital lending, cybersecurity, AI in banking and selected RBI regulatory updates.
 
 ## Day 17 — Static Banking Factbook & Rapid Revision [PENDING]
 - Bank headquarters, taglines and key identities (only major banks; verify latest)
@@ -286,7 +281,7 @@ Use a month-wise structure and retain only exam-relevant facts; avoid random new
 | 13 | Banking Laws & Compliance | Notes uploaded — study pending |
 | 14 | International Institutions, Reports & Indices | Notes uploaded — study pending |
 | 15 | Banking/Financial Current Affairs | Notes uploaded — study pending; rolling updates |
-| 16 | Banking Technology & Fintech Current Affairs | Pending / rolling |
+| 16 | Banking Technology & Fintech | Notes uploaded — study pending |
 | 17 | Static Banking Factbook & Revision | Pending |
 | 18 | Full Revision & Mixed Mock | Pending |
 

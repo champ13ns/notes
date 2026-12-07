@@ -306,6 +306,64 @@ Choose one correct answer, then compare with the answer key below.
 - [RBI: Commercial Banks – Interest Rate on Deposits Directions, 2025 (updated Oct 2026)](https://trackrbi.com/master-direction/13157/reserve-bank-of-india-commercial-banks-interest-rate-on-deposits-directions) — savings interest and current deposits.
 - [RBI: Commercial Banks – Income Recognition, Asset Classification and Provisioning Directions, 2025 (updated July 2026)](https://trackrbi.com/notification/13146/reserve-bank-of-india-commercial-banks-income-recognition-asset-classification) — NPA/SMA classification, asset categories.
 - [Ministry of Finance / DFS: Banking FAQs](https://www.financialservices.gov.in/banking) — SMA 0/1/2.
+
+
+
+# Banking Asset Quality & NPA Metrics — Quick Notes
+
+## 1. Gross Advances
+* **Definition:** The total value of all loans and credit facilities a bank has lent out to borrowers **before** subtracting any provisions or bad-loan adjustments.
+* **Includes:**
+  * All loan types (home, personal, auto, corporate, overdrafts, etc.).
+  * Both healthy/performing loans (**Standard Assets**) and overdue/bad loans (**NPAs**).
+* **Excludes:** Uncollected interest kept in a memorandum account for NPAs (per RBI rules).
+
+---
+
+## 2. Gross NPA (Gross Non-Performing Assets)
+* **Definition:** The total principal value of all defaulted/overdue loans (typically overdue for 90+ days) before deducting provisions.
+* **Formula:**
+  $$\text{Gross NPA Ratio (\%)} = \frac{\text{Gross NPAs}}{\text{Gross Advances}} \times 100$$
+* **What it shows:** The overall quality of the bank's loan book and its lending standards.
+
+---
+
+## 3. Net NPA (Net Non-Performing Assets)
+* **Definition:** The actual bad-loan burden remaining **after** subtracting the money the bank has already set aside (**provisions**) to cover potential losses.
+* **Formulas:**
+  * $\text{Net NPAs} = \text{Gross NPAs} - \text{Provisions for NPAs}$ *(plus minor adjustments like insurance claims received)*
+  * $\text{Net Advances} = \text{Gross Advances} - \text{Provisions for NPAs}$
+  * $$\text{Net NPA Ratio (\%)} = \frac{\text{Net NPAs}}{\text{Net Advances}} \times 100$$
+* **What it shows:** The unbuffered loss that could directly hurt the bank's future profits and capital.
+* **Ideal Benchmark:** **Below 1%** is generally considered healthy.
+* **Key Caveats:**
+  * Newer NPAs backed by strong collateral may carry lower initial provisions under RBI norms.
+  * Aggressive loan **write-offs** can lower Net NPA artificially, so always check alongside Gross NPA and PCR.
+
+---
+
+## 4. Provision Coverage Ratio (PCR)
+* **Definition:** The percentage of Gross NPAs already covered by provisions set aside out of the bank's profits.
+* **Formula:**
+  $$\text{PCR (\%)} = \frac{\text{Total Provisions Held for NPAs}}{\text{Gross NPAs}} \times 100$$
+* **What it shows:** The strength of the bank's safety cushion against bad loans.
+* **Ideal Benchmark:** **70% or higher** (most top Indian banks maintain 70%–85%). At 100% PCR, Net NPA drops to zero.
+
+---
+
+## 5. Quick Numerical Example
+Assume a bank has:
+* **Gross Advances:** ₹1,000 crore
+* **Gross NPAs:** ₹50 crore
+* **Provisions Set Aside:** ₹30 crore
+
+| Metric | Calculation | Result |
+| :--- | :--- | :--- |
+| **Gross NPA Ratio** | $(50 / 1,000) \times 100$ | **5.00%** |
+| **Net NPAs** | $50 - 30$ | **₹20 crore** |
+| **Net Advances** | $1,000 - 30$ | **₹970 crore** |
+| **Net NPA Ratio** | $(20 / 970) \times 100$ | **2.06%** |
+| **PCR** | $(30 / 50) \times 100$ | **60.00%** |
 - [DICGC official FAQs](https://www.dicgc.org.in/FAQs) — ₹5 lakh cover, aggregation, exclusions.
 - [RBI Handbook of Statistics / prudential norms](https://website.rbi.org.in/documents/d/rbi/handbookg27022025d0f3f53f5d3c4310a6bb2f8ac2175d3a) — bank-class-specific asset classification differences.
 
